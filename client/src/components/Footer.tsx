@@ -26,6 +26,7 @@ export default function Footer() {
               <li><Link href="/articles"><span className="flex min-h-11 items-center text-sm text-muted-foreground hover:text-foreground">Articles</span></Link></li>
               <li><Link href="/tools"><span className="flex min-h-11 items-center text-sm text-muted-foreground hover:text-foreground">Free Tools</span></Link></li>
               <li><Link href="/about"><span className="flex min-h-11 items-center text-sm text-muted-foreground hover:text-foreground">About</span></Link></li>
+              <li><Link href="/book"><span className="flex min-h-11 items-center text-sm text-muted-foreground hover:text-foreground">Book a call</span></Link></li>
               <li>
                 <a href="https://bobcatdigital.co" target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center text-sm text-muted-foreground hover:text-foreground">
                   Bobcat Digital
@@ -42,7 +43,7 @@ export default function Footer() {
               <a href="https://x.com/imusmanbashir" target="_blank" rel="noopener noreferrer" className="inline-flex h-11 w-11 items-center justify-center rounded-md text-muted-foreground hover:text-foreground" aria-label="X">
                 <SiX className="h-4 w-4" aria-hidden="true" />
               </a>
-              <a href="https://linkedin.com/in/usmanbashir" target="_blank" rel="noopener noreferrer" className="inline-flex h-11 w-11 items-center justify-center rounded-md text-muted-foreground hover:text-foreground" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/mohammad-usman-bashir/" target="_blank" rel="noopener noreferrer" className="inline-flex h-11 w-11 items-center justify-center rounded-md text-muted-foreground hover:text-foreground" aria-label="LinkedIn">
                 <Linkedin className="h-5 w-5" aria-hidden="true" />
               </a>
             </div>

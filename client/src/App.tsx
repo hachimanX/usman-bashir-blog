@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Home from "@/pages/Home";
 import Articles from "@/pages/Articles";
 import About from "@/pages/About";
+import Book from "@/pages/Book";
 import Article from "@/pages/Article";
 import Tools from "@/pages/Tools";
 import TrademarkPrecheckPage from "@/pages/tools/TrademarkPrecheckPage";
@@ -20,6 +21,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/articles" component={Articles} />
       <Route path="/about" component={About} />
+      <Route path="/book" component={Book} />
       <Route path="/article/:slug" component={Article} />
       <Route path="/tools" component={Tools} />
       {/* One route per tool rather than a dynamic slug: each tool is its own

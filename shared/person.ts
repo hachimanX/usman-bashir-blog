@@ -13,7 +13,7 @@ export const SITE_ORIGIN = "https://usmanbashir.net";
 export const PERSON_ID = `${SITE_ORIGIN}/#person`;
 
 export const PROFILE_LINKS = {
-  linkedin: "https://linkedin.com/in/usmanbashir",
+  linkedin: "https://www.linkedin.com/in/mohammad-usman-bashir/",
   x: "https://x.com/imusmanbashir",
   startfleet: "https://startfleet.io",
   bobcat: "https://bobcatdigital.co",

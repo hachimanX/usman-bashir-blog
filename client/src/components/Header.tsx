@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { href: "/", label: "Home", testId: "link-nav-home" },
   { href: "/articles", label: "Articles", testId: "link-nav-articles" },
   { href: "/about", label: "About", testId: "link-nav-about" },
+  { href: "/book", label: "Book a call", testId: "link-nav-book" },
 ];
 
 export default function Header() {

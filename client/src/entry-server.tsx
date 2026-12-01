@@ -32,6 +32,7 @@ export type PrerenderRoute = {
 export const routes: PrerenderRoute[] = [
   { path: "/", file: "index.html", sitemap: true, priority: "1.0" },
   { path: "/about", file: "about.html", sitemap: true, priority: "0.8" },
+  { path: "/book", file: "book.html", sitemap: true, priority: "0.8" },
   { path: "/articles", file: "articles.html", sitemap: true, priority: "0.7" },
   { path: "/tools", file: "tools.html", sitemap: true, priority: "0.7" },
   ...liveTools().map((t) => ({

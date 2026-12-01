@@ -216,6 +216,12 @@ export default function About() {
                 <span className="font-semibold text-foreground">Email:</span>
                 <ContactEmail className="text-primary hover:underline" />
               </p>
+              <p className="flex flex-wrap items-center gap-2">
+                <span className="font-semibold text-foreground">Book a call:</span>
+                <a href="/book" className="text-primary hover:underline">
+                  Schedule a 15-minute intro call →
+                </a>
+              </p>
               <p className="text-sm">
                 Nothing on this site is legal, tax or financial advice.
               </p>
